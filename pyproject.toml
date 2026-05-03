@@ -1,0 +1,13 @@
+[project]
+name = "covid-analytics"
+version = "1.0.0"
+description = "California COVID-19 trend analysis for 2020"
+requires-python = ">=3.11"
+
+
+dependencies = [
+    "pandas", 
+    "matplotlib",
+    "numpy"
+    ]
+

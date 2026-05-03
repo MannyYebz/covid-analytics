@@ -1,0 +1,4 @@
+covid.py
+__pycache__/
+.venv/
+charts/
