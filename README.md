@@ -17,3 +17,12 @@ A data analysis project exploring COVID-19 cases and deaths in California throug
 ## How to run it
 1. Clone the repository
 2. Install dependencies
+
+pip install pandas matplotlib numpy
+3. Run the analysis
+py covid_analysis.py
+## Tools used
+- Python 3.11
+- Pandas
+- Matplotlib
+- Numpy
